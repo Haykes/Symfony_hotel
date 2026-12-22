@@ -42,8 +42,8 @@ class AppFixtures extends Fixture
                 $managerEntity = new Manager();
                 $managerEntity->setFirstName($faker->firstName())
                     ->setLastName($faker->lastName())
-                    ->setEmail($faker->unique()->email())
-                    ->setPassword(password_hash('password', PASSWORD_DEFAULT))
+                    ->setEmail(sprintf('manager-%d-%d@example.test', $i, $k))
+                    ->setPassword(password_hash(bin2hex(random_bytes(24)), PASSWORD_DEFAULT))
                     ->setRoles(['ROLE_MANAGER'])
                     ->setEstablishment($establishment);
 

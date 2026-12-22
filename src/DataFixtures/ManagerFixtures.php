@@ -24,8 +24,8 @@ class ManagerFixtures extends Fixture
         $specificManager = new Manager();
         $specificManager->setFirstName('Manager')
             ->setLastName('Example')
-            ->setEmail('manager@example.com')
-            ->setPassword(password_hash('password', PASSWORD_DEFAULT))
+            ->setEmail('manager@example.test')
+            ->setPassword(password_hash(($_ENV['DEMO_MANAGER_PASSWORD'] ?? '') ?: bin2hex(random_bytes(24)), PASSWORD_DEFAULT))
             ->setRoles(['ROLE_MANAGER']) // Ajout du rôle ici
             ->setEstablishment($establishment);
 
