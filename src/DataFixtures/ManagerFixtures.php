@@ -9,7 +9,7 @@ use Doctrine\Persistence\ObjectManager;
 
 class ManagerFixtures extends Fixture
 {
-    public function load(ObjectManager $manager)
+    public function load(ObjectManager $manager): void
     {
         // Création d'un établissement pour le manager spécifique
         $establishment = new Establishment();

@@ -11,7 +11,7 @@ use Faker;
 
 class AppFixtures extends Fixture
 {
-    public function load(ObjectManager $manager)
+    public function load(ObjectManager $manager): void
     {
         $faker = Faker\Factory::create();
 
