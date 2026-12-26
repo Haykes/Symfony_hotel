@@ -1,0 +1,34 @@
+{
+  "base": "1546d0516c2565feea8cfc20de3845b64b388b21",
+  "projects": [
+    {
+      "kind": "php",
+      "path": ".",
+      "version": "8.2",
+      "tests": false,
+      "stan": false,
+      "style": false
+    }
+  ],
+  "docker": [
+    "docker-compose.override.yml",
+    "docker-compose.yml"
+  ],
+  "php": true,
+  "js": false,
+  "html": false,
+  "shell": false,
+  "stages": [
+    "inventaire",
+    "secrets",
+    "securite",
+    "actions",
+    "qualite",
+    "docker",
+    "php",
+    "osv0",
+    "composer0",
+    "symfony0",
+    "phpunit0"
+  ]
+}
