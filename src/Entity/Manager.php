@@ -30,7 +30,7 @@ class Manager implements UserInterface, PasswordAuthenticatedUserInterface
     #[ORM\Column(type: "json")]
     private $roles = [];
 
-    #[ORM\ManyToOne(targetEntity: Establishment::class, inversedBy: "managers")]
+    #[ORM\ManyToOne(targetEntity: Establishment::class)]
     #[ORM\JoinColumn(nullable: false)]
     private $establishment;
 
