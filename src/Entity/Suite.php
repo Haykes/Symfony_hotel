@@ -22,7 +22,7 @@ class Suite
     #[ORM\Column(type:"float")]
     private $price;
 
-    #[ORM\ManyToOne(targetEntity:"App\Entity\Establishment", inversedBy:"suites")]
+    #[ORM\ManyToOne(targetEntity:"App\Entity\Establishment")]
     #[ORM\JoinColumn(name:"establishment_id", referencedColumnName:"id")]
     private $establishment;
 
